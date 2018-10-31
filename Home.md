@@ -4,4 +4,5 @@
 ### **Curso**: 2018-2019
 ![](https://github.com/RamosJorge/PracticaBuscaminas-BASE18-19/blob/master/capturabuscaminas.png)
 # **Contenidos de la Wiki del Buscaminas**
-* 
+* [Manual de usuario](https://github.com/RamosJorge/PracticaBuscaminas-BASE18-19/wiki/Manual-de-usuario)
+* [Manual de instalación](https://github.com/RamosJorge/PracticaBuscaminas-BASE18-19/wiki/Manual-de-instalaci%C3%B3n.)
